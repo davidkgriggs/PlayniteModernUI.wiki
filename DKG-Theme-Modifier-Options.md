@@ -25,9 +25,10 @@ Enabling this changes the title of the games in the Main View and Details View t
 Enables Micro Videos to display as the background in the Main view.
 * ### Background Stretch With Fade
 Enables background images to load without zoom and instead fade into the background.
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/BackgroundFade.jpg)
 * ### Background Blur
-Enables a blurred version of the background to fade into instead of the background colour.
-
+Enables a blurred version of the background to fade into instead of the background colour. OPTION "Background Stretch With Fade" MUST BE ENABLED FOR THIS TO WORK.
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/BackgroundBlur.jpg)
 
 ## Drop Shadows
 * ### Drop Shadows
@@ -37,27 +38,28 @@ Enables Drop Shadows on all text to help with readability.
 ## Covers
 * ### Rounded Corners
 Lets covers have rounded corners, you can then set how round from 1 to 30.
-
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/screenshot_04.jpg)
 
 ## List Games Height
 * ### List Games Height
 This sets the height of the Games list in Horizontal Mode. Playing with this number and the cover size you can change how the row of games is presented.
-
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/ListGameHeights.jpg)
 
 ## Trailers
 * ### Trailers
 Enables Trailers in the Game Details view.
-
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/Trailers.jpg)
 
 ## Grid View - Sider Bar
 * ### Side Bar
 Enables or disables the Side Bar when in vertical scroll mode/Grid View.
-
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/Sidebar.jpg)
 
 ## Game Description
 * ### Game Description
 Enables or Disables the Game Description in the Main View.
-
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/GameDescription.jpg)
 
 ## Game Details
 All of the options here turn on and off different bits of information in the Game Details screen in the box in the bottom right.
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/screenshot_03.jpg)
