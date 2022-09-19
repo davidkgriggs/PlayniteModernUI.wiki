@@ -6,7 +6,7 @@ Welcome to the PlayniteModernUI wiki!
 * SuccessStory
 * HowLongToBeat
 
-# Tutirals
+# Tutorials
 
 * [How to add Filter Preset Icons](https://github.com/davidkgriggs/PlayniteModernUI/wiki/Adding-Filter-Icons)
 
