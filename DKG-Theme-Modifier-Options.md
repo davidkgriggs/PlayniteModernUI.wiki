@@ -49,6 +49,12 @@ This sets the height of the Games list in Horizontal Mode. Playing with this num
 * ### Trailers
 Enables Trailers in the Game Details view.
 ![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/Trailers.jpg)
+### My Settings for Extra Metadata Loader:
+![](https://raw.githubusercontent.com/davidkgriggs/PlayniteModernUI/main/Media/Tutorials/ExtraMetadataLoader.jpg)
+
+* The Play button stops or starts the trailer
+* The Sound button mutes or unmutes the Playnite background music
+* The Scale button makes the trailer fullscreen or back to small
 
 ## Grid View - Sider Bar
 * ### Side Bar
